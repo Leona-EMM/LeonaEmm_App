@@ -80,6 +80,17 @@
       "url": "https://voyagebaltimore.com/interview/meet-leona-wilson-of-upper-marlboro/",
       "buttonText": "Go!",
       "enabled": true
+    },
+    {
+      "id": "supporter-1796044691097-649da4a2e4f6a",
+      "type": "supporter",
+      "name": "Girl With A Grill",
+      "tagline": "",
+      "description": "",
+      "thumbnail": "./media/supporter-supporter-1796044691097-649da4a2e4f6a-1796044704238.png",
+      "url": "https://girlwithagrill.github.io/Girl-With-A-Grill/Fan%20App/",
+      "buttonText": "Visit",
+      "enabled": true
     }
   ],
   "community": {
