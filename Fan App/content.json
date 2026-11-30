@@ -91,6 +91,17 @@
       "url": "https://girlwithagrill.github.io/Girl-With-A-Grill/Fan%20App/",
       "buttonText": "Visit",
       "enabled": true
+    },
+    {
+      "id": "supporter-1796046007429-8e91317a4bedf8",
+      "type": "supporter",
+      "name": "Building Kings And Queens",
+      "tagline": "",
+      "description": "Non Profit",
+      "thumbnail": "./media/supporter-supporter-1796046007429-8e91317a4bedf8-1796046024379.png",
+      "url": "https://buildingkingsqueens.github.io/Building_Kings_Queens-App/Fan%20App/index.html",
+      "buttonText": "Visit",
+      "enabled": true
     }
   ],
   "community": {
